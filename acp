@@ -1,0 +1,19 @@
+print("--- 🔢 Secret ASCII Value Checker 🔢 ---")
+print()
+
+# --- Step 1: Choose a character ---
+my_character = "S"
+
+# --- Step 2: Use ord() to get the ASCII value ---
+ascii_code = ord(my_character)
+
+print("The character is:", my_character)
+print("Its secret ASCII code is:", ascii_code)
+print()
+
+# --- Step 3: Use chr() to do the reverse (Bonus) ---
+print("--- 🎁 Reverse Decoder Bonus ---")
+secret_number = 99
+decoded_character = chr(secret_number)
+
+print("The secret number", secret_number, "stands for the character:", decoded_character)
